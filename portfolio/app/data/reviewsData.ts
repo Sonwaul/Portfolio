@@ -88,6 +88,28 @@ const reviewsData: Review[] = [
     siteUrl: "https://julien-faure.fr/",
     logo: "/projects/julien-faure.png",
   },
+  {
+    id: "rev8",
+    author: "Breizh Compagnie",
+    role: "Avis Google · huggii.com",
+    rating: 5,
+    text: "Très satisfaite de l'accompagnement et du travail réalisé pour la création de mon site de e-commerce. Un grand merci à Elliot pour son professionnalisme, sa disponibilité et sa réactivité tout au long du projet. Il a su être à l'écoute de mes besoins et m'accompagner avec efficacité. Une très bonne expérience, je recommande sans hésitation !",
+    date: "2026-10",
+    url: "https://share.google/i1l9NuyVqUbXmD2jF",
+    siteUrl: "https://breizhcompagnie.bzh/",
+    logo: "/projects/breizh-compagnie.png",
+  },
+  {
+    id: "rev9",
+    author: "PG Tubes",
+    role: "Avis Google · huggii.com",
+    rating: 5,
+    text: "Nous avons confié la création de notre site e-commerce à Huggii et nous sommes très satisfaits du résultat. Un grand merci à Elliot, qui a suivi notre projet avec professionnalisme et disponibilité.\nNous recommandons Huggii sans hésiter !",
+    date: "2026-11",
+    url: "https://share.google/j8a1oRyvfMbRBB4of",
+    siteUrl: "https://pgtubes.fr/",
+    logo: "/projects/pg-tubes.png",
+  },
 ];
 
 // Plus récent en premier

@@ -3,7 +3,7 @@ import RealisationsPageContent from "./RealisationsPageContent";
 
 const TITLE = "Réalisations";
 const DESCRIPTION =
-  "Découvrez mes projets e-commerce : intégrations ERP (Sage, EBP, Sellsy), développement Shopify, design UX/UI. 15+ projets livrés depuis 2024.";
+  "Découvrez mes projets e-commerce : intégrations ERP (Sage, EBP, Sellsy, Kaeliips, Wavesoft), développement Shopify, design UX/UI. 35+ projets livrés depuis 2023.";
 
 export const metadata: Metadata = {
   title: TITLE,

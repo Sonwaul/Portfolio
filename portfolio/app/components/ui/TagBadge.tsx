@@ -32,6 +32,8 @@ const TAG_LOGOS: Record<string, string> = {
   "Sage":                "/skills/sage.png",
   "Sage X3":             "/skills/sage.png",
   "Kaeliips":            "/skills/kaeliips.png",
+  "Archipélia":          "/skills/archipelia.png",
+  "Wavesoft":            "/skills/wavesoft.svg",
   "Remix":               "/skills/remix.svg",
   "Claude Code":         "/skills/claude.svg",
   "IA Générative":       "/skills/claude.svg",

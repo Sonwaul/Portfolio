@@ -11,7 +11,7 @@ import ReassuranceBlock from "@/app/components/ui/ReassuranceBlock";
 import ContactSection from "@/app/components/sections/ContactSection";
 import Modal from "@/app/components/ui/Modal";
 
-const ERP_TAGS = ["Sage", "EBP SDK", "EBP SaaS", "Sellsy", "Kaeliips"];
+const ERP_TAGS = ["Sage", "EBP SDK", "EBP SaaS", "Sellsy", "Kaeliips", "Archipélia", "Wavesoft"];
 const DESIGN_TAGS = ["UX/UI", "Figma"];
 
 type Filter = "all" | "erp" | "design" | "seo" | "app";

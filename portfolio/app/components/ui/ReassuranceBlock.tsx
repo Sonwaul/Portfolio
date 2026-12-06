@@ -18,9 +18,9 @@ export default function ReassuranceBlock({ hideCta = false }: { hideCta?: boolea
             <p className="reassurance-cta-desc">{messages.reassurance.contactDesc}</p>
 
             <div className="reassurance-cta-chips">
-              <span className="reassurance-chip"><Clock size={13} aria-hidden="true" /> &lt; 48h de réponse</span>
-              <span className="reassurance-chip"><Layers size={13} aria-hidden="true" /> Lead Projet & Dev Full Stack</span>
-              <span className="reassurance-chip"><ShieldCheck size={13} aria-hidden="true" /> 15+ projets livrés</span>
+              <span className="reassurance-chip"><Clock size={13} aria-hidden="true" /> {messages.reassurance.chipResponse}</span>
+              <span className="reassurance-chip"><Layers size={13} aria-hidden="true" /> {messages.reassurance.chipRole}</span>
+              <span className="reassurance-chip"><ShieldCheck size={13} aria-hidden="true" /> {messages.realisationsPage.heroBadge1}</span>
             </div>
 
             <Link href="/contact" className="reassurance-cta-btn">

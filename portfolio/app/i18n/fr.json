@@ -107,7 +107,9 @@
     "contactEyebrow": "Travaillons ensemble",
     "contactTitle": "Un défi technique ou une migration complexe à confier à un Lead ?",
     "contactDesc": "Que ce soit pour une migration Shopify, une intégration ERP complexe ou le lancement d'une boutique sur-mesure, je réponds personnellement à chaque demande. Premier retour sous 48h ouvrées.",
-    "contactCta": "Lancer l'analyse de mon projet"
+    "contactCta": "Lancer l'analyse de mon projet",
+    "chipResponse": "< 48h de réponse",
+    "chipRole": "Lead Projet & Dev Full Stack"
   },
   "contactPage": {
     "h1": "Concevons ensemble votre prochaine étape technique",
@@ -174,8 +176,8 @@
   "realisationsPage": {
     "heroTitle": "Mes Réalisations",
     "heroDescription": "3 ans à construire des solutions e-commerce exigeantes. Du lancement Shopify bien calibré à l'intégration ERP complexe, chaque projet ici est le résultat d'un vrai travail de fond, côté technique comme côté pilotage.",
-    "heroBadge1": "15+ projets livrés",
-    "heroBadge2": "2024 – 2026",
+    "heroBadge1": "35+ projets livrés",
+    "heroBadge2": "2023 – 2026",
     "heroBadge3": "Shopify & ERP",
     "heroCtaPrimary": "Voir les projets",
     "heroCtaSecondary": "Me contacter"
